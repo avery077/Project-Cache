@@ -1,7 +1,7 @@
 # Project-Cache · 生存知識庫
 
-Offline-first survival knowledge website in Traditional Chinese (HK) and English.
-離線優先嘅生存知識網站，繁體中文（香港）及英文雙語。
+Offline-first survival knowledge website in Traditional Chinese and English, written to apply anywhere in the world.
+離線優先的生存知識網站，繁體中文及英文雙語，內容全球通用。
 
 - v1: plain text, readable on a phone, works fully offline after the first visit (PWA + Service Worker)
 - Zero dependencies: only needs Node.js 18+ (no `npm install`)
@@ -55,7 +55,8 @@ The build warns if an article exists in only one language.
 ## Content licensing rules
 
 - Base content on **public domain** sources (US Army FM 21-76, FEMA / Ready.gov, US CDC) or original writing.
-- Hong Kong sources (Fire Services Dept, Centre for Health Protection, Choose to Survive, etc.) are **reference only**: rewrite in your own words, never copy.
+- Non-public-domain sources (WHO, IFRC / Red Cross, national agencies) are **reference only**: rewrite in your own words, never copy.
+- Keep content universal: no country-specific hotlines, agencies or warning systems. Say "your local emergency number (e.g. 112, 911, 999)" and "your local weather service".
 - List sources in each article's `sources` front matter.
 - Licence for the site's own text: not decided yet (CC BY-SA 4.0 or CC BY 4.0 suggested).
 

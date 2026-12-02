@@ -6,10 +6,9 @@ summary: Staying warm when stranded outdoors — safe fire-making, simple shelte
 status: draft
 sources:
   - US Army FM 21-76 Survival Manual (1992), Chapter 5 "Shelters" and Chapter 7 "Firecraft" (public domain)
-  - Reference only (not quoted, rewritten): HK Agriculture, Fisheries and Conservation Department countryside safety materials, HK Fire Services Department, Hong Kong Observatory
 ---
 
-> **Hong Kong note**: in country parks, fires are only allowed in designated barbecue pits. Hill fire risk is very high in autumn and winter, and lighting fires elsewhere is illegal and can kill. The methods here are for genuine, life-threatening emergencies only. If you're lost on a hike, your first step is always to call 999.
+> **Important**: many parks and wild areas ban open fires or allow them only in designated places, and wildfire risk is high in dry seasons. Lighting fires elsewhere can be illegal and can kill. The methods here are for genuine, life-threatening emergencies only. If you're lost, your first step is always to call emergency services.
 
 ## Priorities: warmth before food
 
@@ -20,12 +19,12 @@ Survival instructors use the "rule of threes" to show what matters most:
 - Without water: about **3 days**
 - Without food: about **3 weeks**
 
-So when stranded outdoors, **staying warm and out of wind and rain** is usually more urgent than food. Hong Kong's hills can get very cold in winter, and with strong wind or soaked clothes you can become hypothermic even when the temperature isn't especially low.
+So when stranded outdoors, **staying warm and out of wind and rain** is usually more urgent than food. Even mild climates get cold at night or at altitude, and with strong wind or soaked clothes you can become hypothermic even when the temperature isn't especially low.
 
 ## If you're lost, do this first
 
 1. **Stop**: don't keep walking. Wandering gets you more lost and wastes energy
-2. **Call for help**: dial 999 (try even with no signal, or dial 112). Look for a nearby distance post (numbered posts along hiking trails) and give the number
+2. **Call for help**: dial your local emergency number (on most mobile phones, 112 and 911 also work in many countries; try even with weak signal). Describe landmarks, trail markers or signposts, or share your GPS coordinates
 3. **Save battery**: switch on power-saving mode and use the phone sparingly after the call
 4. **Think**: when does it get dark? What's the weather doing? Does anyone know where you are?
 5. **Stay put**: once you've called for help, staying where you are is usually safest. Use bright clothing, a torch and a whistle to help rescuers find you (three blasts is the international distress signal)
@@ -131,7 +130,7 @@ Signs: uncontrollable shivering, clumsiness, slurred speech, confusion, drowsine
 
 ## Before you go
 
-- Check the Hong Kong Observatory forecast and warnings
+- Check the forecast and warnings from your national weather service
 - Tell someone where you're going and when you'll be back
 - Carry: water, food, torch, power bank, rain gear, warm layers, whistle, first aid kit, foil blanket
 - Choose a route within your ability and allow time to get down before dark

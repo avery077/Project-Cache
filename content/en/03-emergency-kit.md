@@ -7,7 +7,7 @@ status: draft
 sources:
   - Ready.gov "Build a Kit" and "Make a Plan" (FEMA, public domain)
   - US Army FM 21-76 Survival Manual (1992), Chapters 1–2 (public domain)
-  - Reference only (not quoted, rewritten): HKJC Disaster Preparedness and Response Institute (Choose to Survive), HK Security Bureau public materials
+  - Reference only (not quoted, rewritten): IFRC / Red Cross public preparedness materials
 ---
 
 In a disaster, shops may close, supermarkets may be stripped bare and phone networks may jam. With supplies ready in advance, you and your family can look after yourselves for the first few days without competing with anyone.
@@ -15,7 +15,7 @@ In a disaster, shops may close, supermarkets may be stripped bare and phone netw
 ## Two kinds of preparation
 
 - **Go bag**: grab it when you must leave home now (fire, structural danger, landslide). One per person, light enough to carry, kept near the door
-- **Stay kit**: kept at home for power cuts, water shutdowns, typhoons or times when going out is unsafe. Aim for 3 days to 2 weeks
+- **Stay kit**: kept at home for power cuts, water shutdowns, storms or times when going out is unsafe. Aim for 3 days to 2 weeks
 
 Start with the go bag, then build the stay kit gradually. You don't have to buy everything at once; add one or two items each time you shop.
 
@@ -67,7 +67,7 @@ Start with the go bag, then build the stay kit gradually. You don't have to buy 
 ### Food
 Choose food your household normally eats that needs no fridge and little or no cooking:
 
-- ☐ Canned food: beans, tuna, luncheon meat, corn, fruit
+- ☐ Canned food: beans, tuna, meat, corn, fruit
 - ☐ Instant noodles, rice, oats
 - ☐ Crackers, energy bars, nuts, peanut butter
 - ☐ Long-life milk, powdered milk (infant formula)
@@ -94,7 +94,7 @@ Choose food your household normally eats that needs no fridge and little or no c
 - ☐ Fire extinguisher and fire blanket (near the kitchen)
 - ☐ Duct tape, cable ties, rope
 - ☐ Basic tools: screwdrivers, pliers, adjustable spanner
-- ☐ For typhoons: wide tape for windows (it won't stop glass breaking but reduces flying shards) and towels to block gaps under doors and windows
+- ☐ For storms: wide tape for windows (it won't stop glass breaking but reduces flying shards) and towels to block gaps under doors and windows
 
 ### Documents
 - ☐ Originals of important documents in a waterproof, fireproof pouch
@@ -118,12 +118,13 @@ Choose food your household normally eats that needs no fridge and little or no c
 - Food, water, medication, carrier or lead, poo bags, cat litter
 - Microchip details and a recent photo (in case they get lost)
 
-## Notes for Hong Kong homes
+## Adapting to where you live
 
-- **High floors**: no lifts in a power cut, and carrying water upstairs is hard, so store water beforehand. Know where the stairwells are and have light for night-time
-- **Small flats**: use space under beds, on top of wardrobes and under sofas; split water storage. Hang the go bag behind the door
-- **Typhoon season** (roughly May to November): check all supplies every year before May
+- **Apartment blocks**: no lifts in a power cut, and carrying water upstairs is hard, so store water beforehand. Know where the stairwells are and have light for night-time
+- **Small homes**: use space under beds, on top of wardrobes and under sofas; split water storage. Hang the go bag behind the door
+- **Local hazards**: find out which disasters are most likely where you live (storms, floods, earthquakes, wildfires, extreme heat or cold) and add what they need, such as warm bedding for cold climates or extra water for heat. Check supplies before each high-risk season
 - **Building fires**: know two escape routes; never use the lift in a fire
+- **Rural homes**: help may take longer to arrive, so aim for two weeks of supplies and a way to get information without mobile data
 - **Meeting points**: agree two with your family: one near home, one outside the neighbourhood (such as a relative's home)
 
 ## Family emergency plan
@@ -138,7 +139,7 @@ Supplies are only half of it. Everyone needs to know what to do:
 
 ## Regular checks
 
-- Check every **6 months**, on a fixed date such as the change of season or before typhoon season
+- Check every **6 months**, on a fixed date such as the change of season or before your local storm or winter season
 - Check: food and water dates, batteries, medication, first aid supplies
 - Move food that's close to expiry into everyday meals and replace it
 - Make sure go-bag clothes still fit (especially children's)

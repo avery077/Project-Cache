@@ -7,7 +7,7 @@ status: draft
 sources:
   - US Army FM 21-76 Survival Manual (1992), Chapter 4 "Basic Medicine", hygiene section (public domain)
   - US CDC "Hygiene in Emergencies", handwashing and environmental disinfection guidance (US government work, public domain)
-  - Reference only (not quoted, rewritten): HK Centre for Health Protection, World Health Organization public materials
+  - Reference only (not quoted, rewritten): World Health Organization public materials (WASH in emergencies)
 ---
 
 After a disaster, what makes people ill is often not the disaster itself but the hygiene problems that follow: no clean water, piled-up rubbish and crowding let gastroenteritis, skin infections and respiratory illness spread quickly. A few simple habits cut the risk dramatically.
@@ -125,7 +125,7 @@ Household bleach (about 5%) is a cheap, effective disinfectant. **Always dilute 
 **Never** mix bleach with other cleaners (such as toilet cleaners or ammonia-based products): it releases toxic gas.
 
 ### Mosquitoes
-After flooding or heavy rain, standing water breeds mosquitoes quickly, and Hong Kong has a risk of mosquito-borne diseases such as dengue.
+After flooding or heavy rain, standing water breeds mosquitoes quickly, and in many regions mosquitoes spread diseases such as dengue and malaria.
 
 - Empty standing water at least once a week: plant saucers, buckets, discarded containers, tyres
 - Cover water storage containers
@@ -150,12 +150,12 @@ After flooding or heavy rain, standing water breeds mosquitoes quickly, and Hong
 - The priority is **replacing fluids and salts** to prevent dehydration
 - Oral rehydration salts (from pharmacies) are best; keep some in your first aid kit
 - No sachets? Mix 1 litre of safe drinking water with 6 level teaspoons of sugar and half a level teaspoon of salt, and sip slowly
-- Keep eating bland food such as plain congee, white bread or bananas
+- Keep eating bland food such as plain rice or rice porridge, white bread or bananas
 - Children and older people dehydrate especially easily; watch them closely
 
 ## When to get medical help
 
-See a doctor promptly or call 999 if:
+See a doctor promptly or call emergency services if:
 
 - Diarrhoea or vomiting lasts more than 2 days, or there's blood in the stool
 - Signs of dehydration: intense thirst, dry mouth, little or dark urine, dizziness, no tears in children, drowsiness

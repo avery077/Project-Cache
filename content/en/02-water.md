@@ -8,10 +8,10 @@ sources:
   - US Army FM 21-76 Survival Manual (1992), Chapter 6 "Water Procurement" (public domain)
   - Ready.gov "Water" page and FEMA water storage guidance (public domain)
   - US CDC "Making Water Safe in an Emergency" (US government work, public domain)
-  - Reference only (not quoted, rewritten): HK Water Supplies Department, Centre for Health Protection public materials
+  - Reference only (not quoted, rewritten): WHO technical notes on drinking water in emergencies
 ---
 
-You can survive weeks without food, but only about three days without water. In Hong Kong the usual causes are maintenance shutdowns, burst mains and typhoon damage. Storing water in advance is the cheapest and most effective preparation you can make.
+You can survive weeks without food, but only about three days without water. Supplies can be cut by burst mains, maintenance, storms, floods, earthquakes or drought. Storing water in advance is the cheapest and most effective preparation you can make.
 
 ## How much to store
 

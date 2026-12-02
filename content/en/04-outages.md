@@ -8,10 +8,9 @@ sources:
   - Ready.gov "Power Outages" (FEMA, public domain)
   - US CDC food safety and carbon monoxide poisoning prevention guidance for power outages (public domain)
   - USDA "Keeping Food Safe During an Emergency" (US government work, public domain)
-  - Reference only (not quoted, rewritten): CLP Power, HK Electric, HK Water Supplies Department public materials
 ---
 
-Hong Kong's power and water supply is very reliable, but typhoons, flooding, building maintenance and burst mains can still cut you off, sometimes for hours or even days. A little preparation saves a lot of panic.
+Even where power and water are reliable, storms, floods, heatwaves, cold snaps, maintenance and burst mains can cut you off, sometimes for hours or even days. A little preparation saves a lot of panic.
 
 ## Prepare in advance
 
@@ -26,7 +25,7 @@ Hong Kong's power and water supply is very reliable, but typhoons, flooding, bui
 
 ### Step 1: work out what's happening
 - Check whether neighbours, the corridor and street lights have power
-  - Only your flat is out: check the meter box for a tripped breaker. Unplug all appliances first, then reset the main switch. If it trips again straight away, stop and call an electrician
+  - Only your home is out: check the meter box for a tripped breaker. Unplug all appliances first, then reset the main switch. If it trips again straight away, stop and call an electrician
   - The whole building or area is out: call building management or the power company, or listen to the radio
 
 ### Step 2: protect your appliances
@@ -62,7 +61,7 @@ Hong Kong's power and water supply is very reliable, but typhoons, flooding, bui
 Carbon monoxide has no colour or smell and can cause unconsciousness or death within minutes.
 
 - **Never** use charcoal stoves, barbecues or generators indoors, on balconies or near windows
-- Symptoms: headache, dizziness, nausea, tiredness, confusion. If you suspect poisoning, open windows, get to fresh air and call 999
+- Symptoms: headache, dizziness, nausea, tiredness, confusion. If you suspect poisoning, open windows, get to fresh air and call emergency services
 
 ### Portable gas stoves
 - Use only where there's ventilation

@@ -7,7 +7,7 @@ status: draft
 sources:
   - US Army FM 21-76 Survival Manual (1992), Chapter 4 "Basic Medicine" (US government work, public domain)
   - Ready.gov / FEMA "Until Help Arrives" and Stop the Bleed materials (US government work, public domain)
-  - Reference only (not quoted, rewritten): Hong Kong Fire Services Department, Hong Kong Red Cross, St John Ambulance HK public materials
+  - Reference only (not quoted, rewritten): IFRC International First Aid, Resuscitation and Education Guidelines; WHO emergency care materials
 ---
 
 > This article does not replace a first aid course. If you can, take a certified class: hands-on practice is what makes the difference.
@@ -17,11 +17,11 @@ sources:
 Before you rush in, pause and look around. If you get hurt, you can't help anyone.
 
 - **Check the scene**: fire, smoke, live electricity, traffic, anything about to collapse? If it's dangerous, keep clear or wait for professionals
-- **Call 999** (Hong Kong) or your local emergency number: give the exact address (building, block, floor), number of casualties, what happened, and whether they are responsive and breathing. Stay on the line and follow instructions
+- **Call your local emergency number** (for example 112 in Europe and many other countries, 911 in North America, 999 in the UK and elsewhere; learn yours now): give the exact address (building, floor, unit), number of casualties, what happened, and whether they are responsive and breathing. Stay on the line and follow instructions
 - **Protect yourself from blood and body fluids**: wear gloves if you have them; otherwise cover your hand with a plastic bag
 - **Order of priority**: unresponsive and not breathing normally → severe bleeding → everything else
 
-If others are around, give clear jobs: one person calls 999, another fetches an AED (automated external defibrillator). "You in the red shirt, call 999" works far better than "Can someone help?"
+If others are around, give clear jobs: one person calls emergency services, another fetches an AED (automated external defibrillator). "You in the red shirt, call an ambulance" works far better than "Can someone help?"
 
 ## Bleeding control
 
@@ -54,7 +54,7 @@ Every minute without CPR after the heart stops sharply lowers the chance of surv
 ### Check
 1. Tap their shoulders and shout, "Are you all right?"
 2. If there's no response, look for normal chest movement for no more than 10 seconds
-3. No breathing, or only occasional gasps (agonal breathing): treat it as not breathing. Call 999 and start compressions immediately
+3. No breathing, or only occasional gasps (agonal breathing): treat it as not breathing. Call emergency services and start compressions immediately
 
 ### Adult chest compressions
 - Lay the person on their back on a firm surface
@@ -141,13 +141,13 @@ Shock means the circulation is failing. It can follow severe bleeding, major bur
   1. Lean them forward and give up to **5 firm back blows** between the shoulder blades with the heel of your hand
   2. If that fails, stand behind them, put a fist just above the navel, grasp it with the other hand and pull sharply in and up **5 times** (abdominal thrusts)
   3. Alternate until the object comes out
-- If they become unresponsive: call 999 and start CPR
+- If they become unresponsive: call emergency services and start CPR
 - Infants: no abdominal thrusts. Lay them face-down along your forearm and give 5 back blows; turn them over and give 5 chest thrusts with two fingers
 
 ### Heat stroke
 Signs: very high body temperature, hot red skin (possibly dry), headache, confusion or collapse.
 
-- Call 999 immediately
+- Call emergency services immediately
 - Move them somewhere shaded and cool; remove excess clothing
 - Cool them fast: soak the body with water and fan; ice packs to the neck, armpits and groin
 - If fully alert, give small sips of water
@@ -161,26 +161,26 @@ Signs: uncontrollable shivering (which may stop when severe), slurred speech, cl
 - **Don't** use hot baths or rub the limbs; rewarm gradually
 
 ### Snake bites
-Hong Kong has venomous snakes such as the bamboo pit viper and kraits.
+Most regions have venomous snakes. Treat any bite from an unknown snake as venomous.
 
 - Stay calm and keep as still as possible to slow the spread of venom
 - Remove rings and watches; keep the limb at or below heart level and splint it
 - Remember the snake's colour and shape (don't try to catch it)
-- Call 999
+- Call emergency services
 - **Don't**: cut, suck, apply a tourniquet or ice
 
 ### Wasp and insect stings
 - Move away from the swarm quickly
 - If a stinger is left in the skin, scrape it out with the edge of a card; don't squeeze it
 - Apply a cold compress for pain and swelling
-- Difficulty breathing, swelling of face or throat, or a widespread rash may mean severe allergy: call 999. If they carry an adrenaline auto-injector, help them use it
+- Difficulty breathing, swelling of face or throat, or a widespread rash may mean severe allergy: call emergency services. If they carry an adrenaline auto-injector, help them use it
 
 ### Seizures
 - Move hard objects away and cushion the head
 - **Don't** hold them down and **don't** put anything in their mouth
 - Note when it started
 - When the jerking stops, roll them into the recovery position to keep the airway clear
-- Call 999 if it lasts more than 5 minutes, seizures repeat, it's a first seizure, or they are injured
+- Call emergency services if it lasts more than 5 minutes, seizures repeat, it's a first seizure, or they are injured
 
 ## Recovery position
 
