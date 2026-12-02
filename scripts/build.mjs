@@ -92,7 +92,8 @@ function articleBody(a, L) {
         .map((s) => `<li>${markdownInlineSafe(s)}</li>`)
         .join('')}</ul></section>`
     : '';
-  const status = a.status === 'outline' ? `<p class="status-note">${escapeHtml(L.outlineNote)}</p>` : '';
+  const notes = { outline: L.outlineNote, draft: L.draftNote };
+  const status = notes[a.status] ? `<p class="status-note">${escapeHtml(notes[a.status])}</p>` : '';
   // data-page / data-section hooks are there for a future page-flip ("book") view.
   return `<article class="article" data-slug="${a.slug}">
 <h1>${escapeHtml(a.title || a.slug)}</h1>

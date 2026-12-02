@@ -12,7 +12,8 @@
       "disclaimer": "本站內容只供一般參考，不能取代專業醫療或救援人員。緊急情況請即致電 <strong>999</strong>。",
       "online": "在線",
       "offline": "離線中：正在使用已儲存的內容",
-      "offlineReady": "已儲存，可離線使用"
+      "offlineReady": "已儲存，可離線使用",
+      "draftNote": "初稿：未經醫護或救援專業人士審閱，請以官方指引為準。"
     },
     "en": {
       "htmlLang": "en",
@@ -26,7 +27,8 @@
       "disclaimer": "General information only; not a substitute for trained medical or rescue personnel. In an emergency call <strong>999</strong> (Hong Kong) or your local emergency number.",
       "online": "Online",
       "offline": "Offline: showing saved content",
-      "offlineReady": "Saved for offline use"
+      "offlineReady": "Saved for offline use",
+      "draftNote": "Draft: not yet reviewed by medical or rescue professionals. Follow official guidance where it differs."
     }
   }
 }
