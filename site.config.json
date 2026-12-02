@@ -1,0 +1,32 @@
+{
+  "languages": {
+    "zh": {
+      "htmlLang": "zh-Hant-HK",
+      "siteName": "生存知識庫",
+      "switchLabel": "中文",
+      "intro": "離線都用得嘅生存及應急知識。第一次開過之後，冇網都可以睇。",
+      "tocLabel": "目錄",
+      "sourcesLabel": "資料來源",
+      "backLabel": "返回目錄",
+      "outlineNote": "（本篇仍是大綱，內容撰寫中）",
+      "disclaimer": "本站內容只供一般參考，不能取代專業醫療或救援人員。緊急情況請即致電 <strong>999</strong>。",
+      "online": "在線",
+      "offline": "離線中：正在使用已儲存的內容",
+      "offlineReady": "已儲存，可離線使用"
+    },
+    "en": {
+      "htmlLang": "en",
+      "siteName": "Survival Knowledge Cache",
+      "switchLabel": "English",
+      "intro": "Survival and emergency know-how that works offline. Open it once and it stays readable without a connection.",
+      "tocLabel": "Contents",
+      "sourcesLabel": "Sources",
+      "backLabel": "Back to contents",
+      "outlineNote": "(This article is still an outline; full text in progress.)",
+      "disclaimer": "General information only; not a substitute for trained medical or rescue personnel. In an emergency call <strong>999</strong> (Hong Kong) or your local emergency number.",
+      "online": "Online",
+      "offline": "Offline: showing saved content",
+      "offlineReady": "Saved for offline use"
+    }
+  }
+}

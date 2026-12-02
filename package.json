@@ -1,0 +1,13 @@
+{
+  "name": "project-cache",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Offline-first bilingual (zh-Hant / en) survival knowledge website",
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "serve": "node scripts/serve.mjs",
+    "dev": "node scripts/build.mjs && node scripts/serve.mjs"
+  }
+}

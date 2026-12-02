@@ -1,0 +1,35 @@
+/* v1: plain, readable, print-friendly. Polished UI comes later. */
+:root {
+  --bg: #f7f5ef; --fg: #1f2420; --muted: #5d655f; --accent: #2f4f3a; --warn: #b5452f; --line: #d9d5c8;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #161a17; --fg: #e8e6df; --muted: #a3aaa4; --accent: #8fbf9a; --warn: #e48a74; --line: #333a35; }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--bg); color: var(--fg);
+  font: 18px/1.7 system-ui, -apple-system, "PingFang HK", "Noto Sans HK", "Microsoft JhengHei", sans-serif;
+}
+.site-header, main, .site-footer { max-width: 42rem; margin: 0 auto; padding: 0 16px; }
+.site-header { display: flex; justify-content: space-between; align-items: center; padding-top: 12px; padding-bottom: 12px; border-bottom: 1px solid var(--line); }
+.site-title { font-weight: 700; color: var(--accent); text-decoration: none; }
+a { color: var(--accent); }
+h1 { line-height: 1.3; margin-top: 1.2em; }
+h2 { margin-top: 2em; border-bottom: 1px solid var(--line); padding-bottom: .2em; }
+.summary, .intro { color: var(--muted); }
+.status-note { color: var(--warn); font-size: .9em; }
+.toc { background: rgba(127,127,127,.08); padding: 4px 16px; border-radius: 8px; }
+.toc h2 { border: 0; margin-top: .6em; font-size: 1em; }
+blockquote { margin: 1em 0; padding: .4em 1em; border-left: 4px solid var(--warn); background: rgba(181,69,47,.08); }
+.article-list { padding-left: 0; list-style: none; }
+.article-list li { padding: 12px 0; border-bottom: 1px solid var(--line); }
+.article-list a { font-weight: 600; font-size: 1.1em; text-decoration: none; }
+.article-list p { margin: 4px 0 0; color: var(--muted); }
+.num { display: inline-block; min-width: 1.6em; color: var(--muted); }
+.sources { font-size: .9em; color: var(--muted); }
+.site-footer { margin-top: 3em; padding-top: 12px; padding-bottom: 32px; border-top: 1px solid var(--line); font-size: .85em; color: var(--muted); }
+.chooser { text-align: center; padding-top: 20vh; }
+.lang-list { list-style: none; padding: 0; font-size: 1.3em; }
+.lang-list li { margin: 1em 0; }
+@media print { .site-header nav, .toc, .offline-status { display: none; } body { font-size: 12pt; } }
