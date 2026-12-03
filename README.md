@@ -6,6 +6,11 @@ Offline-first survival knowledge website in Traditional Chinese and English, wri
 - v1: plain text, readable on a phone, works fully offline after the first visit (PWA + Service Worker)
 - Zero dependencies: only needs Node.js 18+ (no `npm install`)
 
+## Reviewing content · 審閱內容
+
+Medical and safety content is still unreviewed. If you are a qualified professional, please see [REVIEW.md](REVIEW.md) and [CONTRIBUTING.md](CONTRIBUTING.md).
+醫療及安全內容尚未經專業審閱。如你是合資格專業人士，請參閱 [REVIEW.md](REVIEW.md) 及 [CONTRIBUTING.md](CONTRIBUTING.md)。
+
 ## Quick start
 
 ```sh

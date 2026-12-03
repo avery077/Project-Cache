@@ -1,0 +1,78 @@
+name: Content review / 內容審閱
+description: For qualified reviewers checking medical or safety content against REVIEW.md. 供合資格人士按 REVIEW.md 審閱醫療或安全內容。
+title: "[Review] "
+labels: ["content-review"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping! Please read [REVIEW.md](../blob/main/REVIEW.md) first. Item IDs (e.g. FA-09, WA-06) are listed there.
+        多謝你幫忙！請先閱讀 [REVIEW.md](../blob/main/REVIEW.md)，項目編號（例如 FA-09、WA-06）列於該文件。
+
+        Please describe changes in your own words; don't paste text from copyrighted manuals or courses.
+        請用自己的文字描述修改，不要貼上受版權保護的手冊或課程原文。
+  - type: dropdown
+    id: article
+    attributes:
+      label: Article / 文章
+      options:
+        - 01 First Aid / 急救
+        - 02 Water / 食水
+        - 03 Emergency Kit / 應急物資
+        - 04 Power & Water Outages / 停電停水
+        - 05 Fire & Shelter / 生火及庇護所
+        - 06 Hygiene & Infectious Disease / 衞生及傳染病
+        - 07 Food / 糧食
+        - 08 Storms & Floods / 風暴及水災
+        - 09 Fire & Evacuation / 火警及疏散
+        - 10 Communications / 通訊及求救訊號
+    validations:
+      required: true
+  - type: checkboxes
+    id: language
+    attributes:
+      label: Version(s) reviewed / 審閱的版本
+      options:
+        - label: English
+        - label: 中文
+  - type: input
+    id: qualification
+    attributes:
+      label: Your relevant qualification or experience / 你的相關資歷或經驗
+      description: e.g. "ED nurse, 8 years", "Red Cross first aid instructor". Only shared publicly if you agree below. 例如「急症室護士，8 年」、「紅十字會急救導師」。
+    validations:
+      required: true
+  - type: input
+    id: guidelines
+    attributes:
+      label: Guidelines / sources you checked against / 所依據的指引或資料
+      description: e.g. ILCOR 2025, AHA 2025, ERC 2025, WHO, CDC, national guidance (please name it).
+  - type: textarea
+    id: items
+    attributes:
+      label: Item-by-item review / 逐項審閱
+      description: One line per item ID. ✅ correct / 正確 · ✏️ needs change / 需修改 · ❓ unsure / 不確定
+      value: |
+        | ID | Result | Comment / suggested change |
+        |----|--------|----------------------------|
+        | FA-01 | ✅ | |
+        | | | |
+    validations:
+      required: true
+  - type: textarea
+    id: other
+    attributes:
+      label: Anything else? Missing topics, dangerous omissions, regional differences / 其他意見：缺漏的題目、危險的遺漏、地區差異
+  - type: checkboxes
+    id: credit
+    attributes:
+      label: Credit / 鳴謝
+      options:
+        - label: You may credit me by GitHub username (and the qualification above) in the article's review record. 可在文章審閱紀錄中以我的 GitHub 用戶名稱（及上述資歷）鳴謝。
+  - type: checkboxes
+    id: disclaimer
+    attributes:
+      label: Acknowledgement / 確認
+      options:
+        - label: I understand this review is voluntary, given in a personal capacity, and is not a substitute for professional advice to any individual. 我明白此審閱屬義務及個人性質，不能取代對任何個人的專業意見。
+          required: true

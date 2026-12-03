@@ -1,0 +1,38 @@
+name: Content error / 內容錯誤
+description: Report a mistake, unsafe advice or a mismatch between the English and Chinese versions. 報告錯誤、不安全的建議或中英文版本不一致。
+title: "[Error] "
+labels: ["content-error"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        If the error could cause serious harm, please say so in the title (e.g. "[Error][Urgent] wrong bleach dose").
+        如錯誤可能導致嚴重傷害，請在標題註明（例如「[Error][Urgent] 漂白水份量錯誤」）。
+  - type: input
+    id: location
+    attributes:
+      label: Where is it? / 錯誤位置
+      description: File and section, e.g. content/en/02-water.md → "Household bleach". 檔案及段落。
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong? / 問題是甚麼？
+    validations:
+      required: true
+  - type: textarea
+    id: fix
+    attributes:
+      label: Suggested correction and source / 建議修正及資料來源
+  - type: dropdown
+    id: severity
+    attributes:
+      label: How serious? / 嚴重程度
+      options:
+        - Could cause death or serious harm / 可導致死亡或嚴重傷害
+        - Could cause harm or illness / 可導致受傷或患病
+        - Minor or unclear wording / 輕微或字眼不清
+        - Translation mismatch / 翻譯不一致
+    validations:
+      required: true
