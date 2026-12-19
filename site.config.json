@@ -13,7 +13,28 @@
       "online": "在線",
       "offline": "離線中：正在使用已儲存的內容",
       "offlineReady": "已儲存，可離線使用",
-      "draftNote": "初稿：未經醫護或救援專業人士審閱，請以官方指引為準。"
+      "draftNote": "初稿：未經醫護或救援專業人士審閱，請以官方指引為準。",
+      "skipLabel": "跳到內容",
+      "topicsLabel": "所有主題",
+      "settingsLabel": "閱讀設定",
+      "textSizeLabel": "字體大小",
+      "smallerLabel": "縮小字體",
+      "largerLabel": "放大字體",
+      "themeLabel": "顏色",
+      "themeAuto": "跟隨系統",
+      "themeLight": "淺色",
+      "themeDark": "深色",
+      "themeBlack": "省電（純黑）",
+      "searchLabel": "搜尋主題",
+      "searchPlaceholder": "搜尋，例如：止血、食水、迷路",
+      "noResults": "找不到相關主題。",
+      "urgentLabel": "緊急情況？先看這些",
+      "prevLabel": "上一篇",
+      "nextLabel": "下一篇",
+      "topLabel": "回到頂部",
+      "printLabel": "列印本篇",
+      "readTime": "約 {n} 分鐘",
+      "allTopicsLabel": "全部主題"
     },
     "en": {
       "htmlLang": "en",
@@ -28,7 +49,36 @@
       "online": "Online",
       "offline": "Offline: showing saved content",
       "offlineReady": "Saved for offline use",
-      "draftNote": "Draft: not yet reviewed by medical or rescue professionals. Follow official guidance where it differs."
+      "draftNote": "Draft: not yet reviewed by medical or rescue professionals. Follow official guidance where it differs.",
+      "skipLabel": "Skip to content",
+      "topicsLabel": "All topics",
+      "settingsLabel": "Reading settings",
+      "textSizeLabel": "Text size",
+      "smallerLabel": "Smaller text",
+      "largerLabel": "Larger text",
+      "themeLabel": "Colours",
+      "themeAuto": "Match system",
+      "themeLight": "Light",
+      "themeDark": "Dark",
+      "themeBlack": "Battery saver (black)",
+      "searchLabel": "Search topics",
+      "searchPlaceholder": "Search, e.g. bleeding, water, lost",
+      "noResults": "No matching topics.",
+      "urgentLabel": "Emergency? Start here",
+      "prevLabel": "Previous",
+      "nextLabel": "Next",
+      "topLabel": "Back to top",
+      "printLabel": "Print this article",
+      "readTime": "{n} min read",
+      "allTopicsLabel": "All topics"
     }
-  }
+  },
+  "urgent": [
+    "first-aid",
+    "fire-evacuation",
+    "earthquakes",
+    "storms-floods",
+    "lost",
+    "chemical-radiation"
+  ]
 }

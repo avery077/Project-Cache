@@ -43,66 +43,128 @@ for (const slug of allSlugs) {
 }
 
 // ---------- templates ----------
-function layout({ lang, title, body, depth, altHref, description = '' }) {
+const esc = escapeHtml;
+const t = (L, key, n) => esc(String(L[key] ?? key).replace('{n}', n));
+
+// Rough reading time: ~200 English words or ~400 CJK characters a minute.
+function readMinutes(a) {
+  const text = a.html.replace(/<[^>]+>/g, ' ');
+  const cjk = (text.match(/[\u3400-\u9fff\uf900-\ufaff]/g) || []).length;
+  const words = (text.replace(/[\u3400-\u9fff\uf900-\ufaff]/g, ' ').match(/[A-Za-z0-9]+/g) || []).length;
+  return Math.max(1, Math.round(cjk / 400 + words / 200));
+}
+
+// Runs before first paint so saved text size / colour theme never flash.
+const PREFS_SCRIPT = `<script>try{var d=document.documentElement,s=localStorage;d.dataset.theme=s.getItem('pc-theme')||'auto';d.dataset.size=s.getItem('pc-size')||'1'}catch(e){}</script>`;
+
+function head({ L, title, description, up }) {
+  return `<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>${esc(title)}</title>
+<meta name="description" content="${esc(description)}">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#2f4f3a">
+<link rel="manifest" href="${up}manifest.webmanifest">
+<link rel="icon" href="${up}icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="${up}icons/icon.svg">
+<link rel="stylesheet" href="${up}assets/style.css">
+${PREFS_SCRIPT}`;
+}
+
+function topicsMenu(lang, current) {
+  const L = site.languages[lang];
+  const items = articles[lang]
+    .map((a) => `<li><a href="${a.slug}.html"${a.slug === current ? ' aria-current="page"' : ''}><span class="num">${a.order}</span>${esc(a.title || a.slug)}</a></li>`)
+    .join('');
+  return `<details class="menu topics-menu">
+  <summary aria-label="${esc(L.topicsLabel)}"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span class="label">${esc(L.topicsLabel)}</span></summary>
+  <div class="menu-panel"><ol class="topics-list">${items}</ol></div>
+</details>`;
+}
+
+function settingsMenu(L) {
+  const themes = ['auto', 'light', 'dark', 'black']
+    .map((k) => `<button type="button" data-set-theme="${k}">${esc(L['theme' + k[0].toUpperCase() + k.slice(1)])}</button>`)
+    .join('');
+  return `<details class="menu settings-menu">
+  <summary aria-label="${esc(L.settingsLabel)}"><span aria-hidden="true" class="aa">Aa</span></summary>
+  <div class="menu-panel">
+    <p class="menu-heading">${esc(L.textSizeLabel)}</p>
+    <div class="size-row"><button type="button" data-size-step="-1" aria-label="${esc(L.smallerLabel)}">A−</button><output class="size-value">100%</output><button type="button" data-size-step="1" aria-label="${esc(L.largerLabel)}">A+</button></div>
+    <p class="menu-heading">${esc(L.themeLabel)}</p>
+    <div class="theme-row">${themes}</div>
+  </div>
+</details>`;
+}
+
+function layout({ lang, title, body, depth, altHref, description = '', current = null }) {
   const L = site.languages[lang];
   const up = depth ? '../'.repeat(depth) : './';
   const other = LANGS.find((l) => l !== lang);
   const switcher = other && altHref
-    ? `<a class="lang-switch" href="${altHref}" hreflang="${site.languages[other].htmlLang}" lang="${site.languages[other].htmlLang}">${escapeHtml(site.languages[other].switchLabel)}</a>`
+    ? `<a class="lang-switch" href="${altHref}" hreflang="${site.languages[other].htmlLang}" lang="${site.languages[other].htmlLang}">${esc(site.languages[other].switchLabel)}</a>`
     : '';
   return `<!doctype html>
-<html lang="${L.htmlLang}">
+<html lang="${L.htmlLang}" data-theme="auto" data-size="1">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>${escapeHtml(title)}</title>
-<meta name="description" content="${escapeHtml(description)}">
-<meta name="theme-color" content="#2f4f3a">
-<link rel="manifest" href="${up}manifest.webmanifest">
-<link rel="icon" href="${up}icons/icon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="${up}assets/style.css">
+${head({ L, title, description, up })}
 </head>
 <body>
+<a class="skip" href="#main">${esc(L.skipLabel)}</a>
 <header class="site-header">
-  <a class="site-title" href="${up}${lang}/index.html">${escapeHtml(L.siteName)}</a>
-  <nav>${switcher}</nav>
+  <div class="bar">
+    <a class="site-title" href="${up}${lang}/index.html"><img src="${up}icons/icon.svg" alt="" width="28" height="28">${esc(L.siteName)}</a>
+    <nav class="tools">
+      ${topicsMenu(lang, current)}
+      ${settingsMenu(L)}
+      ${switcher}
+    </nav>
+  </div>
 </header>
-<main id="main">
+<main id="main" tabindex="-1">
 ${body}
 </main>
 <footer class="site-footer">
-  <p>${L.disclaimer}</p>
-  <p class="offline-status" data-online="${escapeHtml(L.online)}" data-offline="${escapeHtml(L.offline)}" data-ready="${escapeHtml(L.offlineReady)}"></p>
+  <p class="disclaimer">${L.disclaimer}</p>
+  <p class="offline-status" role="status" data-online="${esc(L.online)}" data-offline="${esc(L.offline)}" data-ready="${esc(L.offlineReady)}"></p>
 </footer>
+<a class="to-top" href="#main" aria-label="${esc(L.topLabel)}"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 15l6-6 6 6"/></svg></a>
 <script src="${up}assets/app.js" defer></script>
 </body>
 </html>
 `;
 }
 
-function articleBody(a, L) {
+function articleBody(a, L, prev, next) {
   const toc = a.headings.filter((h) => h.level === 2);
   const tocHtml = toc.length
-    ? `<nav class="toc" aria-label="${escapeHtml(L.tocLabel)}"><h2>${escapeHtml(L.tocLabel)}</h2><ol>${toc
-        .map((h) => `<li><a href="#${h.id}">${escapeHtml(h.text)}</a></li>`)
-        .join('')}</ol></nav>`
+    ? `<details class="toc" open><summary>${esc(L.tocLabel)}</summary><ol>${toc
+        .map((h) => `<li><a href="#${h.id}">${esc(h.text)}</a></li>`)
+        .join('')}</ol></details>`
     : '';
   const sources = Array.isArray(a.sources) && a.sources.length
-    ? `<section class="sources"><h2>${escapeHtml(L.sourcesLabel)}</h2><ul>${a.sources
+    ? `<section class="sources"><h2>${esc(L.sourcesLabel)}</h2><ul>${a.sources
         .map((s) => `<li>${markdownInlineSafe(s)}</li>`)
         .join('')}</ul></section>`
     : '';
   const notes = { outline: L.outlineNote, draft: L.draftNote };
-  const status = notes[a.status] ? `<p class="status-note">${escapeHtml(notes[a.status])}</p>` : '';
+  const status = notes[a.status] ? `<p class="status-note">${esc(notes[a.status])}</p>` : '';
+  const pager = `<nav class="pager">${prev ? `<a class="prev" href="${prev.slug}.html" rel="prev"><small>← ${esc(L.prevLabel)}</small>${esc(prev.title)}</a>` : '<span></span>'}${next ? `<a class="next" href="${next.slug}.html" rel="next"><small>${esc(L.nextLabel)} →</small>${esc(next.title)}</a>` : '<span></span>'}</nav>`;
   // data-page / data-section hooks are there for a future page-flip ("book") view.
   return `<article class="article" data-slug="${a.slug}">
-<h1>${escapeHtml(a.title || a.slug)}</h1>
-${a.summary ? `<p class="summary">${escapeHtml(a.summary)}</p>` : ''}
+<header class="article-head">
+<p class="kicker"><span class="num">${a.order}</span> · ${t(L, 'readTime', readMinutes(a))}</p>
+<h1>${esc(a.title || a.slug)}</h1>
+${a.summary ? `<p class="summary">${esc(a.summary)}</p>` : ''}
 ${status}
+</header>
 ${tocHtml}
+<div class="article-body">
 ${a.html}
+</div>
 ${sources}
-<p class="back"><a href="index.html">← ${escapeHtml(L.backLabel)}</a></p>
+<p class="article-actions"><button type="button" class="print-btn" hidden>${esc(L.printLabel)}</button> <a href="index.html">← ${esc(L.backLabel)}</a></p>
+${pager}
 </article>`;
 }
 
@@ -112,14 +174,30 @@ function markdownInlineSafe(s) {
 
 function indexBody(lang) {
   const L = site.languages[lang];
+  const urgent = (site.urgent || [])
+    .map((slug) => articles[lang].find((a) => a.slug === slug))
+    .filter(Boolean)
+    .map((a) => `<li><a href="${a.slug}.html">${esc(a.title)}</a></li>`)
+    .join('');
   const items = articles[lang]
-    .map((a) => `<li><a href="${a.slug}.html"><span class="num">${a.order}</span> ${escapeHtml(a.title || a.slug)}</a>${a.summary ? `<p>${escapeHtml(a.summary)}</p>` : ''}</li>`)
+    .map((a) => {
+      const keywords = [a.title, a.summary, ...a.headings.map((h) => h.text)].filter(Boolean).join(' ');
+      return `<li data-search="${esc(keywords.toLowerCase())}"><a href="${a.slug}.html"><span class="num">${a.order}</span><span class="card-text"><strong>${esc(a.title || a.slug)}</strong>${a.summary ? `<span class="card-summary">${esc(a.summary)}</span>` : ''}</span></a></li>`;
+    })
     .join('\n');
-  return `<h1>${escapeHtml(L.siteName)}</h1>
-<p class="intro">${escapeHtml(L.intro)}</p>
+  return `<section class="hero">
+<h1>${esc(L.siteName)}</h1>
+<p class="intro">${esc(L.intro)}</p>
+</section>
+${urgent ? `<section class="urgent" aria-labelledby="urgent-h"><h2 id="urgent-h">${esc(L.urgentLabel)}</h2><ul>${urgent}</ul></section>` : ''}
+<section class="all-topics" aria-labelledby="topics-h">
+<h2 id="topics-h">${esc(L.allTopicsLabel)}</h2>
+<p class="search" hidden><label for="q" class="visually-hidden">${esc(L.searchLabel)}</label><input id="q" type="search" placeholder="${esc(L.searchPlaceholder)}" autocomplete="off"></p>
 <ol class="article-list">
 ${items}
-</ol>`;
+</ol>
+<p class="no-results" hidden>${esc(L.noResults)}</p>
+</section>`;
 }
 
 // ---------- write ----------
@@ -142,16 +220,17 @@ const altOf = (slug, lang) => {
 for (const lang of LANGS) {
   const L = site.languages[lang];
   write(`${lang}/index.html`, layout({ lang, title: L.siteName, body: indexBody(lang), depth: 1, altHref: altOf('__index__', lang), description: L.intro }));
-  for (const a of articles[lang]) {
+  articles[lang].forEach((a, i, list) => {
     write(`${lang}/${a.slug}.html`, layout({
       lang,
       title: `${a.title} · ${L.siteName}`,
-      body: articleBody(a, L),
+      body: articleBody(a, L, list[i - 1], list[i + 1]),
+      current: a.slug,
       depth: 1,
       altHref: altOf(a.slug, lang),
       description: a.summary || '',
     }));
-  }
+  });
 }
 
 // Root: language chooser.
@@ -162,13 +241,16 @@ write('index.html', `<!doctype html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${escapeHtml(LANGS.map((l) => site.languages[l].siteName).join(' · '))}</title>
+<meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#2f4f3a">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/style.css">
+${PREFS_SCRIPT}
 </head>
 <body>
 <main id="main" class="chooser">
+<img src="icons/icon.svg" alt="" width="96" height="96">
 <h1>${escapeHtml(LANGS.map((l) => site.languages[l].siteName).join(' / '))}</h1>
 <ul class="lang-list">${chooser}</ul>
 </main>
