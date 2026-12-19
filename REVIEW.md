@@ -33,6 +33,10 @@ Rules we write by (please keep them in mind when suggesting changes):
 | 05 | Fire & Shelter · 生火及庇護所 | `05-fire-shelter.md` | P3 | ⏳ Needs reviewer |
 | 03 | Emergency Kit · 應急物資 | `03-emergency-kit.md` | P3 | ⏳ Needs reviewer |
 | 10 | Communications · 通訊及求救訊號 | `10-communications.md` | P3 | ⏳ Needs reviewer |
+| 11 | Extreme Heat · 酷熱天氣 | `11-extreme-heat.md` | P1 | ⏳ Needs reviewer |
+| 14 | Psychological First Aid · 心理急救 | `14-psychological-first-aid.md` | P1 | ⏳ Needs reviewer |
+| 12 | If You Are Lost · 迷路時怎麼辦 | `12-lost.md` | P2 | ⏳ Needs reviewer |
+| 13 | Finding Direction Without GPS · 沒有 GPS 時辨認方向 | `13-navigation.md` | P3 | ⏳ Needs reviewer |
 
 Maintainers: change the status to 👀 In review (link the issue), then ✅ Reviewed (date, reviewer) once changes are merged.
 
@@ -283,6 +287,103 @@ Suggested reviewers: search and rescue, emergency dispatcher.
   緊急號碼：手機撥 112 轉駁、沒有儲值或 SIM 卡也可撥打、SOS 功能。
 - [ ] **CO-02** (P3) Distress signals: three blasts/flashes; SOS; ground symbols (V assistance, X medical help); Y/N body signals; signal mirror.
   求救訊號：三下哨聲或閃光；SOS；地面符號（V 需要協助、X 需要醫療）；Y／N 身體信號；反光鏡。
+
+---
+
+## 11 · Extreme Heat · 酷熱天氣 — `11-extreme-heat.md` (P1)
+
+Suggested reviewers: emergency or sports medicine physician, occupational health, public health (heat-health), paramedic.
+建議審閱者：急症科或運動醫學醫生、職業健康人員、公共衞生（高溫與健康）人員、救護員。
+
+- [ ] **EH-01** (P2) Risk groups, including people on certain medicines; acclimatisation takes about **1–2 weeks**; humidity matters as much as temperature.
+  高危人士（包括服用某些藥物的人）；身體適應高溫約需 **1–2 星期**；濕度與溫度同樣重要。
+- [ ] **EH-02** (P2) Fans: once air is hotter than about **35 °C**, a fan alone can make things worse; wet the skin first.
+  風扇：氣溫高於約 **35°C** 時，單靠風扇可能更差；應先弄濕皮膚。
+  *Check: recent research suggests the threshold depends on humidity and age (lower for older people). Is a single figure acceptable?* 核對：近年研究指門檻視乎濕度及年齡（長者較低），用單一數字是否恰當？
+- [ ] **EH-03** (P2) Hydration: drink before thirst; pale-yellow urine; replace salt with food or ORS after hours of heavy sweating; large amounts of plain water alone can be harmful; people on fluid restriction should ask their doctor.
+  補充水分：未口渴先喝；尿液淡黃色；長時間大量出汗要靠食物或補液鹽補鹽；只喝大量清水可能有害；需限水的病人應問醫生。
+- [ ] **EH-04** (P1) Never leave children or animals in a parked car.
+  不可把兒童或動物留在停泊的車內。
+- [ ] **EH-05** (P2) Desert: "ration sweat, not water"; sit 30 cm off the ground; stay with the vehicle; eat little if water is scarce.
+  沙漠：「節省汗水，不要節省食水」；坐在離地 30 厘米的地方；留在車旁；缺水時少吃。
+- [ ] **EH-06** (P2) Heat rash and heat cramps: first aid.
+  熱疹及熱痙攣的處理。
+- [ ] **EH-07** (P1) Heat exhaustion: signs; lie down, **raise legs slightly**, cool, sips if alert; seek help if vomiting, worsening or not better within **~1 hour**.
+  熱衰竭：徵狀；平臥、**稍為抬高雙腳**、降溫、清醒才可小口喝水；嘔吐、惡化或約 **1 小時**內未好轉要求醫。
+- [ ] **EH-08** (P1) Heat stroke: ~**40 °C** or more, hot skin dry **or** sweating, confusion as key sign; call emergency; **cold-water immersion up to the neck** is best, otherwise continuous soaking + fanning + ice packs to neck/armpits/groin; cool until help arrives or clearly better; no drinks if confused; **no paracetamol or aspirin**; recovery position and CPR if needed.
+  中暑：約 **40°C** 或以上，皮膚熱而乾**或**仍出汗，神志不清是主要警號；求救；**浸冷水至頸部**最好，否則不斷淋水加扇風及冰敷頸、腋下、腹股溝；持續降溫直至救援到達或明顯好轉；神志不清不可給飲品；**不可給撲熱息痛或阿士匹靈**；需要時擺復原臥式及做心肺復甦。
+  *Check: is advising lay people to immerse someone safe without monitoring (risk of over-cooling, drowning)? Note: First Aid article FA-17 should match this wording.* 核對：建議一般人在沒有監測下進行冷水浸泡是否安全（過度降溫、遇溺風險）？另外，急救文章 FA-17 的寫法應與此一致。
+- [ ] **EH-09** (P3) Pets: pavement test with back of hand; heat stress signs; cool (not ice-cold) water and vet.
+  寵物：用手背測試路面；中暑徵狀；用涼水（非冰水）降溫並聯絡獸醫。
+
+---
+
+## 14 · Psychological First Aid · 心理急救 — `14-psychological-first-aid.md` (P1)
+
+Suggested reviewers: psychiatrist, clinical psychologist, disaster mental health worker, crisis-line or PFA trainer, child psychologist.
+建議審閱者：精神科醫生、臨床心理學家、災難心理健康工作者、危機熱線或心理急救導師、兒童心理學家。
+
+- [ ] **PF-01** (P2) "Normal reactions" list and the message that most people recover with time and support.
+  「正常反應」清單，以及大部分人會隨時間及支援康復的訊息。
+- [ ] **PF-02** (P2) Self-calming: box breathing (4-4-4-4, longer out-breath), 5-4-3-2-1 grounding, "next small step".
+  自我平靜：方形呼吸（4-4-4-4，呼氣稍長）、5-4-3-2-1 著陸練習、「下一小步」。
+  *Check: is breath-holding appropriate for people prone to panic attacks?* 核對：閉氣步驟是否適合容易驚恐發作的人？
+- [ ] **PF-03** (P2) Survival-situation mindset advice (admit stress, plan, routine, hope).
+  求生處境的心態建議（承認壓力、計劃、作息、保持希望）。
+- [ ] **PF-04** (P1) Prepare, Look, Listen, Link steps, and the do / don't lists.
+  準備、觀察、聆聽、連結的步驟，以及應做與不應做清單。
+  *Check: consistency with current WHO / IASC PFA guidance; any wording that could be culturally inappropriate globally.* 核對：是否符合現行 WHO／IASC 心理急救指引；有否在部分文化中不恰當的字眼。
+- [ ] **PF-05** (P1) "Don't force anyone to talk"; going over traumatic events in detail soon afterwards can make things worse.
+  「不要強迫別人說」；事後不久詳細重述創傷經歷可能令情況更差。
+- [ ] **PF-06** (P2) Children: reactions by age group; limit media exposure; keep families together; unaccompanied children.
+  兒童：各年齡層的反應；減少接觸新聞影像；讓家庭留在一起；無人陪伴的兒童。
+- [ ] **PF-07** (P2) Helper self-care.
+  助人者的自我照顧。
+- [ ] **PF-08** (P1) When to get professional help, including symptoms lasting **a month or more**.
+  何時尋求專業協助，包括徵狀持續 **一個月或以上**。
+- [ ] **PF-09** (P1) Suicide risk: ask directly; asking does not plant the idea; don't leave alone if risk is immediate; remove means; contact a crisis line or emergency services.
+  自殺風險：直接詢問；詢問不會令對方產生念頭；風險迫切時不要讓對方獨處；移走危險物品；聯絡危機熱線或緊急服務。
+  *Check: wording and safety for lay readers; should we point to an international helpline directory instead of "find your local number"?* 核對：對一般讀者的措辭及安全性；應否提供國際求助熱線名錄，而非只叫讀者「查找當地號碼」？
+
+---
+
+## 12 · If You Are Lost · 迷路時怎麼辦 — `12-lost.md` (P2)
+
+Suggested reviewers: search and rescue volunteer, mountain rescue, wilderness first aid instructor.
+建議審閱者：搜救義工、山嶺救援人員、野外急救導師。
+
+- [ ] **LO-01** (P2) S.T.O.P.; stay put vs move criteria; "walk downhill to water" with the gorge/cliff warning.
+  S.T.O.P.；留在原地或移動的判斷準則；「往下走找水源」及峽谷懸崖警告。
+  *Check: is "walk downhill" good general advice, given search data on lost-person behaviour?* 核對：按迷路者行為的搜救數據，「往下走」是否適合作一般建議？
+- [ ] **LO-02** (P2) Phone use: GPS works without signal; emergency texts; satellite SOS; battery care in cold.
+  手機：沒有訊號 GPS 仍可用；緊急短訊；衞星求救；寒冷時保護電池。
+- [ ] **LO-03** (P2) Waiting spot and priorities: weather protection → water → signals; ground insulation.
+  等候地點及優先次序：防風雨 → 食水 → 求救訊號；地面隔熱。
+- [ ] **LO-04** (P1) Stranded vehicle in snow: keep exhaust clear, run the engine about **10 minutes each hour**, window slightly open (carbon monoxide).
+  車輛被困雪中：保持排氣管暢通，每小時只開引擎約 **10 分鐘**，窗戶稍為打開（一氧化碳）。
+- [ ] **LO-05** (P2) Children: "stay put and hug a tree", answer strangers calling your name, whistle.
+  兒童：「留在原地、抱住大樹」、有人叫名字要回應（即使是陌生人）、吹哨子。
+- [ ] **LO-06** (P3) Signalling and prevention checklist.
+  求救訊號及出發前預防清單。
+
+---
+
+## 13 · Finding Direction Without GPS · 沒有 GPS 時辨認方向 — `13-navigation.md` (P3)
+
+Suggested reviewers: outdoor / navigation instructor, orienteering coach, amateur astronomer.
+建議審閱者：戶外或野外定向導師、定向運動教練、業餘天文愛好者。
+
+This article is not medical, but wrong directions can get people more lost. Please check the methods are described correctly for both hemispheres.
+此文章與醫療無關，但方向錯誤會令人更迷失。請核對各方法在南北半球的描述是否正確。
+
+- [ ] **NA-01** (P2) Shadow-tip and equal-shadow methods (first mark west).
+  影端法及等影法（第一個標記為西）。
+- [ ] **NA-02** (P2) Watch method in each hemisphere, with the daylight-saving adjustment.
+  南北半球的手錶法，包括夏令時間調整。
+- [ ] **NA-03** (P2) Stars: Polaris via the Big Dipper (~5×) and Cassiopeia; Southern Cross (~4.5×); star movement; Orion's Belt.
+  星象：以北斗七星（約 5 倍）及仙后座找北極星；南十字星（約 4.5 倍）；觀察星體移動；獵戶座腰帶。
+- [ ] **NA-04** (P3) Moon methods; improvised compass (30–50 strokes in one direction); natural-sign myths; declination.
+  月亮辨向；自製指南針（同一方向擦 30–50 次）；自然現象的迷思；磁偏角。
 
 ---
 
