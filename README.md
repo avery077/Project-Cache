@@ -1,30 +1,61 @@
-# Project-Cache · 生存知識庫
+# Project-Cache · Survival Knowledge Cache
 
-Offline-first survival knowledge website in Traditional Chinese and English, written to apply anywhere in the world.
-離線優先的生存知識網站，繁體中文及英文雙語，內容全球通用。
+**English** · [繁體中文](README.zh-Hant.md)
 
-- v1: plain text, readable on a phone, works fully offline after the first visit (PWA + Service Worker)
-- Zero dependencies: only needs Node.js 18+ (no `npm install`)
+An offline-first website of practical survival and emergency knowledge, in **English** and **Traditional Chinese**, written to apply anywhere in the world.
 
-## Reviewing content · 審閱內容
+Open the site once and it keeps working with no internet connection, which is when this kind of information is most needed.
 
-Medical and safety content is still unreviewed. If you are a qualified professional, please see [REVIEW.md](REVIEW.md) and [CONTRIBUTING.md](CONTRIBUTING.md).
-醫療及安全內容尚未經專業審閱。如你是合資格專業人士，請參閱 [REVIEW.md](REVIEW.md) 及 [CONTRIBUTING.md](CONTRIBUTING.md)。
+> [!WARNING]
+> **Not medical or professional advice. Not a substitute for emergency services.**
+> In an emergency, call your local emergency number first (for example 112, 911 or 999).
+> All articles are **drafts that have not yet been reviewed** by medical, rescue or safety professionals. They may contain mistakes. Where they differ from official guidance in your country, follow the official guidance. See [Disclaimer](#disclaimer).
+
+## What's inside
+
+14 articles, each in both languages:
+
+| # | Topic | # | Topic |
+|---|---|---|---|
+| 1 | First aid | 8 | Storms and floods |
+| 2 | Water: storage, filtering and disinfection | 9 | Fire and evacuation |
+| 3 | Emergency kit and home supplies | 10 | Communications and distress signals |
+| 4 | Power and water outages | 11 | Extreme heat |
+| 5 | Fire and shelter | 12 | If you are lost |
+| 6 | Hygiene and infectious disease | 13 | Finding direction without GPS |
+| 7 | Food storage and cooking without power | 14 | Psychological first aid |
+
+The content is **global**: no country-specific hotlines, agencies or warning systems. Articles refer to "your local emergency number" and "your local weather service" instead.
+
+## Features
+
+- **Works offline.** A Service Worker saves every page on the first visit (PWA). It can be added to a phone's home screen.
+- **Bilingual.** Each article exists in English and Traditional Chinese, linked to each other.
+- **Plain and light.** v1 is plain text, readable on any phone, with no tracking and no external requests.
+- **Zero dependencies.** Building needs only Node.js 18 or newer. No `npm install`.
+
+Planned: a more polished interface, and later a book-style page-flip view.
 
 ## Quick start
 
 ```sh
+git clone <this repository>
+cd Project-Cache
 npm run build   # content/ → dist/
 npm run serve   # http://localhost:8080
 npm run dev     # build + serve
 ```
 
-## Structure
+To use it offline on a phone, deploy the `dist/` folder to any static host with **https** (for example GitHub Pages, Netlify or Cloudflare Pages), open it once, then optionally "Add to Home Screen". Service Workers only run on `https://` or `localhost`.
+
+After any content change, the next visit downloads the new version automatically.
+
+## Project structure
 
 ```
 content/
-  zh/01-first-aid.md     中文文章
-  en/01-first-aid.md     English article (same slug = linked translations)
+  en/01-first-aid.md     English article
+  zh/01-first-aid.md     Chinese article (same slug = linked translations)
 static/                  CSS, JS, icon, manifest (copied as-is into dist/)
 scripts/
   build.mjs              builds HTML pages, content.json and sw.js
@@ -32,48 +63,60 @@ scripts/
   sw.template.js         Service Worker (precache everything, cache-first)
   serve.mjs              local test server
 site.config.json         per-language UI text (site name, labels, disclaimer)
-dist/                    build output (git-ignored) — deploy this folder
+REVIEW.md                checklist for professional reviewers
+dist/                    build output (git-ignored); deploy this folder
 ```
 
-## Writing an article
+### Writing an article
 
 Each article is a Markdown file with front matter:
 
 ```md
 ---
-title: 急救
+title: First Aid
 slug: first-aid          # same slug in zh/ and en/ links the two versions
 order: 1                 # position in the contents list
 summary: One-line description
-status: outline          # remove when the article is finished
+status: draft            # shows a "not yet reviewed" note
 sources:
   - Where the information comes from (and its licence)
 ---
 
-## Section heading       ← each ## becomes its own <section> (a future "page")
+## Section heading       ← each ## becomes its own <section>
 - bullet points, **bold**, [links](https://…)
 > Warning box
 ```
 
-The build warns if an article exists in only one language.
+The build warns if an article exists in only one language. Each `##` section and `dist/content.json` give hooks for a future UI without changing the content.
 
-## Content licensing rules
+## Help wanted: reviewers
 
-- Base content on **public domain** sources (US Army FM 21-76, FEMA / Ready.gov, US CDC) or original writing.
-- Non-public-domain sources (WHO, IFRC / Red Cross, national agencies) are **reference only**: rewrite in your own words, never copy.
-- Keep content universal: no country-specific hotlines, agencies or warning systems. Say "your local emergency number (e.g. 112, 911, 999)" and "your local weather service".
-- List sources in each article's `sources` front matter.
-- Licence for the site's own text: not decided yet (CC BY-SA 4.0 or CC BY 4.0 suggested).
+The most valuable help is a check by people with real training: doctors, nurses, paramedics, pharmacists, first-aid instructors, public health, food safety and fire safety professionals, and search-and-rescue volunteers.
 
-## Offline / PWA
+- **[REVIEW.md](REVIEW.md)** lists, item by item, what needs checking in each article, with the highest-risk items (P1) first.
+- **[CONTRIBUTING.md](CONTRIBUTING.md)** explains how to report a result. You don't need to know Git: opening an issue with the *Content review* form is enough.
+- Found a mistake? Open an issue with the *Content error* form. Mark it urgent if it could cause serious harm.
 
-`build.mjs` lists every file in `dist/` inside `sw.js` and stamps a version hash,
-so after any content change the next visit downloads the new version automatically.
-Service Workers need `https://` or `localhost`; to test offline on a phone, deploy
-`dist/` to an https host (e.g. GitHub Pages, Netlify, Cloudflare Pages).
+## Sources
 
-## Future UI
+Articles are based on **public domain** works and original writing, including:
 
-Pages are plain semantic HTML with `data-slug` / `data-section` hooks, and
-`dist/content.json` holds all article metadata and headings, so a polished UI
-or a book-style page-flip view can be layered on without changing the content.
+- US Army FM 21-76 *Survival Manual* (1992) and FM 3-25.26 *Map Reading and Land Navigation*
+- US CDC, FEMA / Ready.gov, US Fire Administration, USDA, US National Weather Service, US National Park Service, SAMHSA
+
+Materials from WHO, IFRC / Red Cross and similar bodies are used **for reference only**: their ideas are checked against, but their text is never copied. Each article lists its sources in its front matter and at the end of the page.
+
+## Licence
+
+This repository uses two licences:
+
+| What | Licence | File |
+|---|---|---|
+| Written content (`content/`) and documentation | [Creative Commons Attribution-ShareAlike 4.0](https://creativecommons.org/licenses/by-sa/4.0/) (CC BY-SA 4.0) | [LICENSE-CONTENT](LICENSE-CONTENT) |
+| Code (`scripts/`, `static/`, config) | [MIT](https://opensource.org/license/mit) | [LICENSE](LICENSE) |
+
+In short, you may copy, translate, print, adapt and share the content, including commercially, as long as you **credit Project-Cache**, link to the licence, say if you changed it, and share your adapted version under the same licence. The public-domain source works remain public domain.
+
+## Disclaimer
+
+The information here is general and educational only. It is not medical, legal or professional advice and does not replace training, professional care or instructions from emergency services and local authorities. Situations differ, and guidelines change over time. The content is provided "as is", without warranty of any kind, and the authors and contributors accept no liability for any loss or injury arising from its use. Use your judgement, and get trained in first aid where you can.

@@ -31,7 +31,7 @@ Pull requests are welcome. Please:
 
 ## Licence
 
-The licence for the site's text has not been chosen yet (CC BY-SA 4.0 or CC BY 4.0 is likely). By contributing you agree that your contribution may be published under that licence.
+The site's written content is licensed under [CC BY-SA 4.0](LICENSE-CONTENT) and the code under the [MIT licence](LICENSE). By contributing, you agree that your contribution is published under the same licence as the part of the repository you change.
 
 ---
 
@@ -68,4 +68,4 @@ The licence for the site's text has not been chosen yet (CC BY-SA 4.0 or CC BY 4
 
 ### 授權
 
-網站文字的授權方式尚未決定（大概會是 CC BY-SA 4.0 或 CC BY 4.0）。提交貢獻即表示你同意貢獻內容可按該授權發布。
+網站文字內容採用 [CC BY-SA 4.0](LICENSE-CONTENT) 授權，程式碼採用 [MIT 授權](LICENSE)。提交貢獻即表示你同意貢獻內容按你所修改部分的相同授權發布。
