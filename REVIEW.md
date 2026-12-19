@@ -37,6 +37,10 @@ Rules we write by (please keep them in mind when suggesting changes):
 | 14 | Psychological First Aid · 心理急救 | `14-psychological-first-aid.md` | P1 | ⏳ Needs reviewer |
 | 12 | If You Are Lost · 迷路時怎麼辦 | `12-lost.md` | P2 | ⏳ Needs reviewer |
 | 13 | Finding Direction Without GPS · 沒有 GPS 時辨認方向 | `13-navigation.md` | P3 | ⏳ Needs reviewer |
+| 15 | Earthquakes · 地震 | `15-earthquakes.md` | P1 | ⏳ Needs reviewer |
+| 16 | Extreme Cold and Winter Storms · 嚴寒天氣及冬季風暴 | `16-cold-weather.md` | P1 | ⏳ Needs reviewer |
+| 18 | Chemical and Radiation Emergencies · 化學品及輻射事故 | `18-chemical-radiation.md` | P1 | ⏳ Needs reviewer |
+| 17 | Wildfire Smoke and Air Pollution · 山火煙霧及空氣污染 | `17-smoke-air-quality.md` | P2 | ⏳ Needs reviewer |
 
 Maintainers: change the status to 👀 In review (link the issue), then ✅ Reviewed (date, reviewer) once changes are merged.
 
@@ -384,6 +388,93 @@ This article is not medical, but wrong directions can get people more lost. Plea
   星象：以北斗七星（約 5 倍）及仙后座找北極星；南十字星（約 4.5 倍）；觀察星體移動；獵戶座腰帶。
 - [ ] **NA-04** (P3) Moon methods; improvised compass (30–50 strokes in one direction); natural-sign myths; declination.
   月亮辨向；自製指南針（同一方向擦 30–50 次）；自然現象的迷思；磁偏角。
+
+---
+
+## 15 · Earthquakes · 地震 — `15-earthquakes.md` (P1)
+
+Suggested reviewers: earthquake / civil protection specialist, structural engineer, search and rescue (USAR) team member, tsunami warning or coastal emergency planner.
+建議審閱者：地震或民防專家、結構工程師、城市搜救隊成員、海嘯預警或沿岸應急規劃人員。
+
+- [ ] **EQ-01** (P1) Drop, Cover, Hold On; stay inside; don't run outside or stand in a doorway; in bed stay put with pillow; Lock, Cover, Hold On for wheelchairs.
+  趴下、掩護、穩住；留在室內；不要往外跑或站在門框下；在床上用枕頭護頭；輪椅使用者「鎖定、掩護、穩住」。
+  *Check: is this advice right for regions with many unreinforced masonry or adobe buildings, where collapse is more likely?* 核對：在大量未加固磚石或泥磚建築的地區，這些建議是否仍然適用？
+- [ ] **EQ-02** (P2) Outdoors and city streets (step into a strong building's doorway rather than stay on the pavement); driving; mountains.
+  戶外及市區街道（寧可躲進堅固建築物門口，不要留在行人路上）；駕駛中；山區。
+- [ ] **EQ-03** (P1) Trapped: don't light flames; tap on pipes or use a whistle; shout only as last resort.
+  被困：不可點火；敲打水管或吹哨子；叫喊只作最後手段。
+- [ ] **EQ-04** (P1) Tsunami natural warnings (strong or long shaking ~**20 s**, sea withdrawing, roar); go on foot to **30 m above sea level or 3 km inland**; vertical evacuation as last resort; multiple waves.
+  海嘯自然警號（強烈或持續約 **20 秒**的搖晃、海水後退、巨響）；步行到**海拔 30 米或離岸 3 公里**；垂直疏散作最後手段；海浪會一連串出現。
+- [ ] **EQ-05** (P1) After shaking: gas leak actions, electricity, leaving damaged buildings, stored water in heater and cistern.
+  搖晃後：燃氣洩漏的處理、電力、離開受損建築物、熱水爐及水箱存水。
+- [ ] **EQ-06** (P2) Myths: doorway, "triangle of life", small quakes.
+  迷思：門框、「生命三角」、小地震。
+
+---
+
+## 16 · Extreme Cold and Winter Storms · 嚴寒天氣及冬季風暴 — `16-cold-weather.md` (P1)
+
+Suggested reviewers: emergency or wilderness medicine physician, mountain rescue, paramedic, cold-water safety instructor, fire safety officer (heating).
+建議審閱者：急症科或野外醫學醫生、山嶺救援人員、救護員、冷水安全導師、消防安全主任（取暖設備）。
+
+- [ ] **CW-01** (P1) Carbon monoxide: never use generators, barbecues, charcoal or gas ovens indoors; symptoms; get to fresh air.
+  一氧化碳：切勿在室內使用發電機、燒烤爐、木炭或燃氣焗爐取暖；徵狀；到空氣流通處。
+- [ ] **CW-02** (P2) Heaters **1 m (3 ft)** from anything that burns; one warm room; avoid cotton; avoid sweating; heart risk when shovelling snow.
+  暖爐與可燃物保持 **1 米（3 呎）**；只用一個房間保暖；避免棉質衣物；避免出汗；鏟雪時的心臟風險。
+- [ ] **CW-03** (P1) Frostbite: signs; treat hypothermia first; don't walk on frozen feet; rewarm in **warm, not hot** water; no rubbing, no direct heat; **don't rewarm if it may refreeze**; don't break blisters.
+  凍傷：徵狀；先處理體溫過低；不要用凍傷的腳走路；用**溫水而非熱水**回暖；不可搓擦或直接加熱；**可能再結冰便不要回暖**；不要弄破水泡。
+  *Check: should we give a water temperature range (e.g. 37–39 °C) or is "comfortable to an unaffected hand" safer for lay readers?* 核對：應否提供水溫範圍（例如 37–39°C），還是「用沒受傷的手試水感覺舒適」對一般讀者更安全？
+- [ ] **CW-04** (P1) Hypothermia: below **35 °C**; signs including shivering stopping as a danger sign; handle gently, keep flat; remove wet clothes; insulate; warm the core first; warm sweet drinks only if fully alert; no rubbing, hot baths or alcohol; prolonged CPR.
+  體溫過低：低於 **35°C**；徵狀，包括停止發抖是危險訊號；動作輕柔、保持平躺；除去濕衣；隔熱；先溫暖身體中央；完全清醒才可喝溫暖甜飲；不可搓擦、浸熱水或喝酒；持續心肺復甦。
+  *Note: First Aid article (hypothermia section) and Fire & Shelter should match this wording.* 註：「急救」一文（體溫過低部分）及「生火與庇護所」的寫法應與此一致。
+- [ ] **CW-05** (P2) Trench (immersion) foot: prevention and care.
+  戰壕足（浸泡足）：預防及處理。
+- [ ] **CW-06** (P1) Falling through ice: control breathing first; turn back the way you came; kick to horizontal; roll away; "reach or throw, don't go".
+  跌入冰下：先控制呼吸；轉向來時方向；踢腳令身體水平；滾動離開；「伸手或拋物，不要下水」。
+  *Check: is the advice to rest arms on the ice so they freeze to it appropriate for a general audience?* 核對：「把手臂放在冰上讓其凍結以保持浮起」是否適合一般讀者？
+
+---
+
+## 17 · Wildfire Smoke and Air Pollution · 山火煙霧及空氣污染 — `17-smoke-air-quality.md` (P2)
+
+Suggested reviewers: respiratory physician, public health (air quality), occupational hygienist (respirator fit), wildfire service or fire officer.
+建議審閱者：呼吸科醫生、公共衞生（空氣質素）人員、職業衞生師（口罩貼合度）、山火救援或消防人員。
+
+- [ ] **AQ-01** (P1) When to seek emergency care: chest pain, severe breathlessness, wheeze not relieved by usual inhaler.
+  何時緊急求醫：胸口痛、嚴重氣促、平日吸入劑無法舒緩的喘鳴。
+- [ ] **AQ-02** (P2) Respirators (N95/KN95/FFP2/KF94) work only with a tight seal; cloth/surgical masks don't help much; no protection from gases; children; people with heart/lung disease.
+  防護口罩（N95／KN95／FFP2／KF94）必須緊貼才有效；布口罩及外科口罩作用不大；不能阻擋氣體；兒童；心肺病患者。
+- [ ] **AQ-03** (P2) Clean-air room steps; don't add indoor pollution; heat may be the greater danger.
+  潔淨空氣房的步驟；不在室內製造污染；高溫可能是更大危險。
+- [ ] **AQ-04** (P2) Home-made box-fan filter (MERV 13, one or four filters) and its safety notes.
+  自製方形風扇濾網（MERV 13，一塊或四塊濾網）及安全提示。
+  *Check: are MERV ratings understood outside North America? Should we add the equivalent ISO 16890 / EN 779 class (e.g. ePM1 50%+ / F7)?* 核對：北美以外的讀者是否認識 MERV 評級？應否加上對應的 ISO 16890／EN 779 等級（例如 ePM1 50% 以上／F7）？
+- [ ] **AQ-05** (P1) Wildfire: leave early; trapped in a vehicle, building or on foot.
+  山火：及早離開；被困車內、建築物內或徒步時的應對。
+- [ ] **AQ-06** (P3) Ash clean-up; dust storms and volcanic ash (pull off, lights off, foot off brake).
+  清理灰燼；沙塵暴及火山灰（駛離路面、關燈、腳離剎車）。
+
+---
+
+## 18 · Chemical and Radiation Emergencies · 化學品及輻射事故 — `18-chemical-radiation.md` (P1)
+
+Suggested reviewers: toxicologist or poison centre specialist, hazmat firefighter, radiation protection / health physicist, emergency physician.
+建議審閱者：毒理學家或中毒諮詢中心專家、危險品處理消防員、輻射防護專家、急症科醫生。
+
+- [ ] **HZ-01** (P1) Outdoors: upwind, uphill, upstream; move crosswind out of the plume; ~**1 km** distance; don't approach casualties.
+  戶外：上風、上坡、上游；橫越風向離開雲團；約 **1 公里**距離；不要走近傷者。
+  *Check: is a single distance figure appropriate, given that it depends on the substance and release size?* 核對：安全距離視乎物質及外洩規模，用單一數字是否恰當？
+- [ ] **HZ-02** (P1) Shelter in place: close up, turn off ventilation; **above ground for chemicals**, **basement / centre of building for radiation**; sealing with plastic and tape only for a few hours; **24 hours** for radiation.
+  就地避難：關好門窗、關掉通風；**化學品選地面以上**、**輻射選地庫或建築物中央**；膠布膠紙密封只適用數小時；輻射時留 **24 小時**。
+- [ ] **HZ-03** (P1) Self-decontamination: remove outer clothing first; cut off over-the-head items; shower with soap, shampoo, **no conditioner**; eyes **10–15 minutes**; discard contact lenses; don't induce vomiting.
+  自行清除污染：先脫外層衣物；需從頭脫下的衣服剪開；用肥皂淋浴、洗頭水洗頭、**不用護髮素**；眼睛沖洗 **10–15 分鐘**；丟棄隱形眼鏡；不要催吐。
+  *Check: some guidance now says to rinse eyes for 15–20 minutes for chemicals. Which figure should we use? Should the First Aid article (chemical burns, 20 min) match?* 核對：部分指引建議化學品入眼沖洗 15–20 分鐘，應採用哪個數字？「急救」一文（化學燒傷 20 分鐘）是否應一致？
+- [ ] **HZ-04** (P1) Potassium iodide: thyroid and radioactive iodine only; only on official advice; not iodised salt or iodine antiseptic.
+  碘化鉀：只保護甲狀腺、只防放射性碘；只在官方指示下服用；不可用加碘鹽或碘消毒液代替。
+- [ ] **HZ-05** (P2) Nuclear explosion: don't look at flash; take cover; get deep inside a solid building within minutes; stay **24 hours**.
+  核爆：不要望向閃光；尋找掩護；幾分鐘內進入堅固建築物深處；留在室內 **24 小時**。
+- [ ] **HZ-06** (P2) Household chemicals: bleach + ammonia, bleach + acids, bleach + alcohol.
+  家用化學品：漂白水 + 氨、漂白水 + 酸、漂白水 + 酒精。
 
 ---
 
